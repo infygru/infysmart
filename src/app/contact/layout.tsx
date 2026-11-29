@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Contact Infysmart | Get a Free CCTV & Security System Quote',
-  description: 'Contact Infysmart for CCTV installation, Solar panels, Biometric systems & Automation in Tamil Nadu & Karnataka. Call +91-9445675619 or request a free site visit.',
+  description: 'Contact Infysmart for CCTV installation, Solar panels, Biometric systems & Automation in Tamil Nadu & Karnataka. Call +91-8300290019 or request a free site visit.',
   alternates: { canonical: 'https://infysmart.com/contact' },
   openGraph: {
     title: 'Contact Infysmart | Get a Free CCTV & Security System Quote',

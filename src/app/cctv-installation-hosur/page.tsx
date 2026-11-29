@@ -133,8 +133,8 @@ export default function HosurCCTVPage() {
               <Link href="/get-quote/cctv" className="bg-brand-orange text-white px-8 py-4 rounded-lg font-bold hover:bg-orange-700 transition-all shadow-lg text-center">
                 Get Free Hosur Quote
               </Link>
-              <a href="tel:+919445675619" className="px-8 py-4 rounded-lg font-bold text-white border border-slate-600 hover:bg-slate-800 transition-colors text-center flex items-center justify-center gap-2">
-                <Phone className="w-4 h-4" /> +91 94456 75619
+              <a href="tel:+918300290019" className="px-8 py-4 rounded-lg font-bold text-white border border-slate-600 hover:bg-slate-800 transition-colors text-center flex items-center justify-center gap-2">
+                <Phone className="w-4 h-4" /> +91 83002 90019
               </a>
             </div>
           </FadeIn>
@@ -274,8 +274,8 @@ export default function HosurCCTVPage() {
             <Link href="/get-quote/cctv" className="bg-brand-orange text-white px-10 py-4 rounded-lg font-bold hover:bg-orange-700 transition-all">
               Request Free Quote
             </Link>
-            <a href="tel:+919445675619" className="border border-slate-600 text-white px-10 py-4 rounded-lg font-bold hover:bg-slate-800 transition-all flex items-center justify-center gap-2">
-              <Phone className="w-4 h-4" /> Call: +91 94456 75619
+            <a href="tel:+918300290019" className="border border-slate-600 text-white px-10 py-4 rounded-lg font-bold hover:bg-slate-800 transition-all flex items-center justify-center gap-2">
+              <Phone className="w-4 h-4" /> Call: +91 83002 90019
             </a>
           </div>
           <p className="text-slate-500 text-sm mt-6">

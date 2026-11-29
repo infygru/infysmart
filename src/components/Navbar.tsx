@@ -314,7 +314,7 @@ export default function Navbar({ settings }: { settings: GlobalSettings | null }
 
           <div className="mt-3 pt-3 border-t border-gray-100 space-y-2">
             <a
-              href="tel:+919445675619"
+              href="tel:+918300290019"
               className="flex items-center justify-center gap-2 w-full py-2.5 bg-brand-blue text-white font-bold rounded-xl text-sm hover:bg-blue-700 transition-colors"
             >
               <Phone className="h-4 w-4" /> Call Now

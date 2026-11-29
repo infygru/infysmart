@@ -73,7 +73,7 @@ export default async function LocationPage({ params }: Props) {
       '@type': 'LocalBusiness',
       name: 'Infysmart',
       url: 'https://infysmart.com',
-      telephone: '+919445675619',
+      telephone: '+918300290019',
     },
     areaServed: {
       '@type': data.type === 'city' ? 'City' : 'AdministrativeArea',
@@ -156,11 +156,11 @@ export default async function LocationPage({ params }: Props) {
                 </p>
                 <div className="flex flex-wrap gap-3">
                   <a
-                    href="tel:+919445675619"
+                    href="tel:+918300290019"
                     className="inline-flex items-center gap-2 bg-brand-blue hover:bg-brand-blue/90 text-white font-bold px-6 py-3 rounded-xl transition-colors"
                   >
                     <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                    Call Now: +91 94456 75619
+                    Call Now: +91 83002 90019
                   </a>
                   <Link
                     href="/get-quote/cctv"
@@ -277,7 +277,7 @@ export default async function LocationPage({ params }: Props) {
                   <div className="text-brand-blue font-semibold text-sm mb-3">{pkg.cameras}</div>
                   <div className="text-slate-400 text-xs leading-relaxed mb-5">{pkg.extras}</div>
                   <a
-                    href="tel:+919445675619"
+                    href="tel:+918300290019"
                     className="block text-center bg-slate-700 hover:bg-brand-blue text-white text-sm font-bold py-2.5 rounded-xl transition-colors"
                   >
                     Get Quote
@@ -321,11 +321,11 @@ export default async function LocationPage({ params }: Props) {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="tel:+919445675619"
+                href="tel:+918300290019"
                 className="inline-flex items-center justify-center gap-2 bg-brand-blue hover:bg-brand-blue/90 text-white font-bold px-8 py-4 rounded-xl text-base transition-colors"
               >
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                Call +91 94456 75619
+                Call +91 83002 90019
               </a>
               <Link
                 href="/get-quote/cctv"

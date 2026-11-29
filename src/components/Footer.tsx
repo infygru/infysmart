@@ -152,8 +152,8 @@ export default function Footer({ settings }: { settings?: GlobalSettings | null 
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-brand-blue" />
-                <a href={`tel:${settings?.contact_phone || '+919445675619'}`} className="hover:text-white text-xs">
-                  {settings?.contact_phone || '+91 94456 75619'}
+                <a href={`tel:${settings?.contact_phone || '+918300290019'}`} className="hover:text-white text-xs">
+                  {settings?.contact_phone || '+91 83002 90019'}
                 </a>
               </li>
               <li className="flex items-center gap-2.5">

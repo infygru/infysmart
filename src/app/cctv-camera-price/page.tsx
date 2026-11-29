@@ -372,7 +372,7 @@ export default function CCTVPricePage() {
             <Link href="/shop" className="flex items-center justify-center gap-2 border border-slate-600 text-white px-10 py-4 rounded-lg font-bold hover:bg-slate-800 transition-all">
               <ShoppingCart className="w-4 h-4" /> Buy Cameras Online
             </Link>
-            <a href="tel:+919445675619" className="flex items-center justify-center gap-2 border border-slate-600 text-white px-10 py-4 rounded-lg font-bold hover:bg-slate-800 transition-all">
+            <a href="tel:+918300290019" className="flex items-center justify-center gap-2 border border-slate-600 text-white px-10 py-4 rounded-lg font-bold hover:bg-slate-800 transition-all">
               <Phone className="w-4 h-4" /> Call Now
             </a>
           </div>

@@ -179,7 +179,7 @@ const organizationSchema = {
       image: "https://infysmart.com/og-image.png",
       description:
         "Government-approved vendor for Industrial CCTV, Solar Power, Biometric Access Control, and Security Automation systems across Tamil Nadu and Karnataka.",
-      telephone: "+919445675619",
+      telephone: "+918300290019",
       email: "info@infysmart.com",
       address: {
         "@type": "PostalAddress",

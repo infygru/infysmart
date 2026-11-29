@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls D:/infysmartsolutions/public && du -sh D:/infysmartsolutions/public/* 2>/dev/null | sort -rh | head -30)",
+      "Bash(ls D:/infysmartsolutions/src/app/cctv-installation && cat D:/infysmartsolutions/src/app/cctv-installation/\\\\[location\\\\]/page.tsx | head -60)",
+      "Bash(ls D:/infysmartsolutions/src/app/shop && cat D:/infysmartsolutions/src/app/shop/\\\\[slug\\\\]/page.tsx | head -60)",
+      "Bash(cat D:/infysmartsolutions/src/app/shop/\\\\[slug\\\\]/page.tsx | grep -n \"Product\\\\|schema\\\\|Schema\\\\|structured\\\\|json\" | head -30)",
+      "Bash(curl -s https://infysmart.com/robots.txt)",
+      "Bash(curl -sI http://infysmart.com/robots.txt)",
+      "Bash(curl -sI http://infysmart.com/)",
+      "Bash(ssh root@89.116.21.22 \"cat /etc/nginx/sites-enabled/infysmart.com 2>/dev/null || cat /etc/nginx/sites-available/infysmart.com 2>/dev/null || grep -r 'infysmart' /etc/nginx/ --include='*.conf' -l 2>/dev/null\")",
+      "Bash(ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=no root@89.116.21.22 \"docker ps | grep -i traefik\" 2>&1)",
+      "Bash(cd D:/infysmartsolutions && grep -rl \"9445675619\" src/ | xargs sed -i \\\\\n  -e 's/919445675619/918300290019/g' \\\\\n  -e 's/9445675619/8300290019/g' \\\\\n  -e 's/94456 75619/83002 90019/g' \\\\\n  -e 's/9445-675619/8300290019/g')"
+    ]
+  }
+}

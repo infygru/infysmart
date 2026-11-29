@@ -5,7 +5,7 @@ import FadeIn from '@/components/animations/FadeIn';
 
 export const metadata: Metadata = {
   title: 'Authorized CCTV Dealers in Chennai | Hikvision, Dahua, CP Plus | Infysmart',
-  description: 'Buy CCTV cameras in Chennai from authorized dealers. Wholesale prices for Hikvision, Dahua, CP Plus. Fast delivery across Chennai. Call +91 94456 75619 for bulk orders.',
+  description: 'Buy CCTV cameras in Chennai from authorized dealers. Wholesale prices for Hikvision, Dahua, CP Plus. Fast delivery across Chennai. Call +91 83002 90019 for bulk orders.',
   keywords: [
     'CCTV Dealers Chennai',
     'CCTV Camera Sales Chennai',
@@ -44,7 +44,7 @@ const localBusinessSchema = {
   name: 'Infysmart - CCTV Camera Dealers Chennai',
   description: 'Authorized wholesale and retail dealer for Hikvision, Dahua, CP Plus CCTV cameras and security systems in Chennai.',
   url: 'https://infysmart.com/cctv-dealers-chennai',
-  telephone: '+919445675619',
+  telephone: '+918300290019',
   address: {
     '@type': 'PostalAddress',
     streetAddress: '16, Sarathi Nagar, Saidapet',
@@ -141,7 +141,7 @@ export default function ChennaiDealersPage() {
               <Link href="/shop" className="bg-brand-blue text-white px-8 py-4 rounded-lg font-bold hover:bg-blue-700 transition-all shadow-lg flex items-center justify-center gap-2">
                 <ShoppingCart className="w-5 h-5" /> Browse Products
               </Link>
-              <a href="tel:+919445675619" className="border border-slate-600 text-white px-8 py-4 rounded-lg font-bold hover:bg-slate-800 transition-all flex items-center justify-center gap-2">
+              <a href="tel:+918300290019" className="border border-slate-600 text-white px-8 py-4 rounded-lg font-bold hover:bg-slate-800 transition-all flex items-center justify-center gap-2">
                 <Phone className="w-5 h-5" /> Call for Bulk Rates
               </a>
             </div>

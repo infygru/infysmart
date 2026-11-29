@@ -30,7 +30,7 @@ export default function ContactPageClient() {
       if (!res.ok) throw new Error('Failed');
       setSubmitted(true);
     } catch {
-      setError('Something went wrong. Please call us directly at +91 94456 75619.');
+      setError('Something went wrong. Please call us directly at +91 83002 90019.');
     } finally {
       setLoading(false);
     }
@@ -66,7 +66,7 @@ export default function ContactPageClient() {
                 </div>
                 <div>
                   <p className="font-semibold text-slate-900">Phone / WhatsApp</p>
-                  <a href="tel:+919445675619" className="text-brand-blue font-medium hover:underline">+91 94456 75619</a>
+                  <a href="tel:+918300290019" className="text-brand-blue font-medium hover:underline">+91 83002 90019</a>
                   <p className="text-xs text-slate-500 mt-0.5">Mon–Sat, 9 AM – 7 PM</p>
                 </div>
               </div>
@@ -122,7 +122,7 @@ export default function ContactPageClient() {
                 <CheckCircle className="w-16 h-16 text-green-500" />
                 <h3 className="text-xl font-bold text-slate-900">Thank you, {name}!</h3>
                 <p className="text-slate-600 max-w-sm">
-                  We received your enquiry and will call you back within 2 hours. For urgent needs, call <a href="tel:+919445675619" className="text-brand-blue font-semibold">+91 94456 75619</a>.
+                  We received your enquiry and will call you back within 2 hours. For urgent needs, call <a href="tel:+918300290019" className="text-brand-blue font-semibold">+91 83002 90019</a>.
                 </p>
               </div>
             ) : (

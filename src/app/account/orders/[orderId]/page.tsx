@@ -295,7 +295,7 @@ export default async function OrderDetailPage({
         {/* ── Actions ── */}
         <div className="flex flex-col sm:flex-row gap-3">
           <a
-            href={`https://wa.me/919445675619?text=${whatsappMsg}`}
+            href={`https://wa.me/918300290019?text=${whatsappMsg}`}
             target="_blank"
             rel="noopener noreferrer"
             className="flex-1 flex items-center justify-center gap-2 py-3.5 bg-[#25D366] text-white font-bold rounded-xl hover:bg-green-500 transition-colors text-sm"

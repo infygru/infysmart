@@ -167,7 +167,7 @@ const serviceSchema = {
         "@type": "LocalBusiness",
         name: "Infysmart Solutions",
         url: "https://infysmart.com",
-        telephone: "+91-9445675619",
+        telephone: "+91-8300290019",
         address: {
             "@type": "PostalAddress",
             addressLocality: "Chennai",
@@ -260,7 +260,7 @@ export default function CCTVRentalPage() {
                                 Get a Free Quote
                             </Link>
                             <a
-                                href="tel:+919445675619"
+                                href="tel:+918300290019"
                                 className="px-8 py-4 rounded-lg font-bold text-white border border-slate-600 hover:bg-slate-800 transition-colors text-center flex items-center justify-center gap-2"
                             >
                                 <Phone className="w-4 h-4" /> Call Now
@@ -426,7 +426,7 @@ export default function CCTVRentalPage() {
 
                     <p className="text-center text-slate-500 text-sm mt-8">
                         Multi-day discounts available. Custom packages for events over 2,000 attendees.{' '}
-                        <a href="tel:+919445675619" className="text-orange-400 hover:underline">Call for a quote.</a>
+                        <a href="tel:+918300290019" className="text-orange-400 hover:underline">Call for a quote.</a>
                     </p>
                 </div>
             </section>
@@ -537,10 +537,10 @@ export default function CCTVRentalPage() {
                             Request Free Quote
                         </Link>
                         <a
-                            href="tel:+919445675619"
+                            href="tel:+918300290019"
                             className="border-2 border-white/70 text-white px-10 py-4 rounded-lg font-bold hover:bg-white/10 transition-colors flex items-center justify-center gap-2"
                         >
-                            <Phone className="w-4 h-4" /> +91 94456 75619
+                            <Phone className="w-4 h-4" /> +91 83002 90019
                         </a>
                     </div>
                 </div>

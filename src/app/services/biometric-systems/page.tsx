@@ -65,7 +65,7 @@ export default async function BiometricSystemsPage() {
                             <Link href="/contact" className="bg-brand-blue text-white px-8 py-4 rounded-lg font-bold hover:bg-blue-700 transition-all shadow-lg shadow-blue-900/50 text-center">
                                 Get Quote
                             </Link>
-                            <Link href="tel:+919445675619" className="px-8 py-4 rounded-lg font-bold text-white border border-slate-600 hover:bg-slate-800 transition-colors text-center">
+                            <Link href="tel:+918300290019" className="px-8 py-4 rounded-lg font-bold text-white border border-slate-600 hover:bg-slate-800 transition-colors text-center">
                                 Call Expert
                             </Link>
                         </div>

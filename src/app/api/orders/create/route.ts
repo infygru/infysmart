@@ -188,7 +188,7 @@ export async function POST(request: Request) {
       <p style="font-size:13px;color:#92400e;margin:0;font-weight:600">📞 COD Order — Call Confirmation</p>
       <p style="font-size:12px;color:#b45309;margin:6px 0 0">A sales representative will call you on <strong>${body.customer_phone}</strong> within 1 business day to confirm your order before dispatch.</p>
     </div>` : ''}
-    <p style="font-size:12px;color:#94a3b8;text-align:center">For queries, contact <a href="mailto:info@infysmart.com" style="color:#FF4500">info@infysmart.com</a> or WhatsApp <a href="https://wa.me/919445675619" style="color:#FF4500">+91 94456 75619</a></p>
+    <p style="font-size:12px;color:#94a3b8;text-align:center">For queries, contact <a href="mailto:info@infysmart.com" style="color:#FF4500">info@infysmart.com</a> or WhatsApp <a href="https://wa.me/918300290019" style="color:#FF4500">+91 83002 90019</a></p>
   </div>
   <div style="background:#f8fafc;border-top:1px solid #e2e8f0;padding:16px 32px;text-align:center">
     <p style="font-size:11px;color:#94a3b8;margin:0">© ${new Date().getFullYear()} Infysmart Technologies, Hosur. All rights reserved.</p>

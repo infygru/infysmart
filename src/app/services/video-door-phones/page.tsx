@@ -66,7 +66,7 @@ export default async function VideoDoorPhonePage() {
                             <Link href="/contact" className="bg-brand-orange text-white px-8 py-4 rounded-lg font-bold hover:bg-orange-700 transition-all shadow-lg shadow-orange-900/50 text-center">
                                 Get Quote for VDP
                             </Link>
-                            <Link href="tel:+919445675619" className="px-8 py-4 rounded-lg font-bold text-white border border-slate-600 hover:bg-slate-800 transition-colors text-center">
+                            <Link href="tel:+918300290019" className="px-8 py-4 rounded-lg font-bold text-white border border-slate-600 hover:bg-slate-800 transition-colors text-center">
                                 Talk to Expert
                             </Link>
                         </div>

@@ -172,8 +172,8 @@ export default function ChennaiCCTVPage() {
               <Link href="/get-quote/cctv" className="bg-brand-blue text-white px-8 py-4 rounded-lg font-bold hover:bg-blue-700 transition-all shadow-lg text-center">
                 Get Free Chennai Quote
               </Link>
-              <a href="tel:+919445675619" className="px-8 py-4 rounded-lg font-bold text-white border border-slate-600 hover:bg-slate-800 transition-colors text-center flex items-center justify-center gap-2">
-                <Phone className="w-4 h-4" /> +91 94456 75619
+              <a href="tel:+918300290019" className="px-8 py-4 rounded-lg font-bold text-white border border-slate-600 hover:bg-slate-800 transition-colors text-center flex items-center justify-center gap-2">
+                <Phone className="w-4 h-4" /> +91 83002 90019
               </a>
             </div>
           </FadeIn>
@@ -405,8 +405,8 @@ export default function ChennaiCCTVPage() {
             <Link href="/get-quote/cctv" className="bg-white text-brand-blue px-10 py-4 rounded-lg font-bold hover:bg-blue-50 transition-all shadow-xl">
               Request Free Quote
             </Link>
-            <a href="tel:+919445675619" className="border border-white text-white px-10 py-4 rounded-lg font-bold hover:bg-white/10 transition-all flex items-center justify-center gap-2">
-              <Phone className="w-4 h-4" /> Call: +91 94456 75619
+            <a href="tel:+918300290019" className="border border-white text-white px-10 py-4 rounded-lg font-bold hover:bg-white/10 transition-all flex items-center justify-center gap-2">
+              <Phone className="w-4 h-4" /> Call: +91 83002 90019
             </a>
           </div>
           <div className="mt-10 pt-6 border-t border-blue-800/50 flex flex-col md:flex-row items-center justify-center gap-4 text-blue-200 text-sm">

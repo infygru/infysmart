@@ -68,7 +68,7 @@ export default async function OrderConfirmationPage({ params, searchParams }: Pa
   const whatsappMsg = encodeURIComponent(
     `Hi Infysmart, I just placed an order!\n\nOrder Number: ${orderNumber}\nTotal: ₹${order.total_amount?.toLocaleString('en-IN')}\n\nPlease confirm the delivery timeline.`
   );
-  const whatsappUrl = `https://wa.me/919445675619?text=${whatsappMsg}`;
+  const whatsappUrl = `https://wa.me/918300290019?text=${whatsappMsg}`;
 
   return (
     <main className="min-h-screen bg-gray-50">

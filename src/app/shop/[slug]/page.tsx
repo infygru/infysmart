@@ -234,7 +234,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
 
               <div className="flex flex-col sm:flex-row gap-3">
                 <a
-                  href="tel:+919445675619"
+                  href="tel:+918300290019"
                   className="flex-1 flex items-center justify-center gap-2 bg-gradient-to-r from-[#FF4500] to-orange-500 hover:from-orange-600 hover:to-orange-400 text-white py-3 rounded-xl font-bold text-sm transition-all"
                 >
                   <Phone className="w-4 h-4" /> Call for Price
