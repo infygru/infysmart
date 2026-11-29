@@ -103,7 +103,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     url: `https://infysmart.com/blog/${slug}`,
     image: currentBlog.image ? getAssetUrl(currentBlog.image) : 'https://infysmart.com/og-image.png',
     datePublished: currentBlog.date_published,
-    dateModified: currentBlog.date_updated || currentBlog.date_published,
+    dateModified: currentBlog.date_published,
     author: {
       "@type": "Person",
       name: currentBlog.author || "Infysmart Team",
