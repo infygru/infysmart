@@ -5,7 +5,7 @@ import { readItems } from '@directus/sdk';
 const BASE_URL = 'https://infysmart.com';
 
 // Use today's date for all static pages so Google sees them as freshly validated
-const SITE_UPDATED = new Date();
+const SITE_UPDATED = new Date('2026-11-30');
 
 const staticPages: MetadataRoute.Sitemap = [
   {
@@ -164,6 +164,13 @@ const staticPages: MetadataRoute.Sitemap = [
     lastModified: SITE_UPDATED,
     changeFrequency: 'daily',
     priority: 0.7,
+  },
+  // CCTV rental
+  {
+    url: `${BASE_URL}/cctv-rental`,
+    lastModified: SITE_UPDATED,
+    changeFrequency: 'monthly',
+    priority: 0.8,
   },
   // Legal
   {

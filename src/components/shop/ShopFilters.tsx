@@ -4,7 +4,6 @@ import { useRouter, useSearchParams, usePathname } from 'next/navigation';
 import { useCallback, useTransition, useState } from 'react';
 import { X, ChevronDown, ChevronUp } from 'lucide-react';
 import type { ProductCategory, ProductBrand } from '@/lib/directus';
-import { formatPrice } from '@/lib/utils';
 
 interface ShopFiltersProps {
   categories: ProductCategory[];
@@ -13,18 +12,8 @@ interface ShopFiltersProps {
   onApply?: () => void;
 }
 
-const PRICE_RANGES = [
-  { label: 'Under ₹5,000', min: 0, max: 5000 },
-  { label: '₹5,000 – ₹15,000', min: 5000, max: 15000 },
-  { label: '₹15,000 – ₹50,000', min: 15000, max: 50000 },
-  { label: '₹50,000 – ₹1,00,000', min: 50000, max: 100000 },
-  { label: 'Above ₹1,00,000', min: 100000, max: 0 },
-];
-
 const SORT_OPTIONS = [
   { label: 'Featured', value: 'featured' },
-  { label: 'Price: Low to High', value: 'price_asc' },
-  { label: 'Price: High to Low', value: 'price_desc' },
   { label: 'Newest First', value: 'newest' },
   { label: 'Name: A–Z', value: 'name_asc' },
 ];
@@ -36,7 +25,7 @@ export default function ShopFilters({ categories, brands, totalCount, onApply }:
   const [, startTransition] = useTransition();
 
   const [expandedSections, setExpandedSections] = useState({
-    categories: true, brands: true, price: true, availability: true,
+    categories: true, brands: true, availability: true,
   });
 
   const toggleSection = (key: keyof typeof expandedSections) =>
@@ -44,13 +33,11 @@ export default function ShopFilters({ categories, brands, totalCount, onApply }:
 
   const activeCategory = searchParams.get('category') ?? '';
   const activeBrands = searchParams.getAll('brand');
-  const activeMinPrice = searchParams.get('min_price') ?? '';
-  const activeMaxPrice = searchParams.get('max_price') ?? '';
   const activeSort = searchParams.get('sort') ?? 'featured';
   const inStockOnly = searchParams.get('in_stock') === '1';
   const activeSearch = searchParams.get('q') ?? '';
 
-  const activeFilterCount = [activeCategory, ...activeBrands, activeMinPrice, inStockOnly ? '1' : ''].filter(Boolean).length;
+  const activeFilterCount = [activeCategory, ...activeBrands, inStockOnly ? '1' : ''].filter(Boolean).length;
 
   const updateParams = useCallback(
     (updates: Record<string, string | string[] | null>) => {
@@ -174,33 +161,6 @@ export default function ShopFilters({ categories, brands, totalCount, onApply }:
         </FilterSection>
       )}
 
-      {/* Price Range */}
-      <FilterSection title="Price Range" expanded={expandedSections.price} onToggle={() => toggleSection('price')}>
-        <ul className="space-y-0.5">
-          <li>
-            <button
-              onClick={() => updateParams({ min_price: null, max_price: null })}
-              className={`w-full text-left px-3 py-2 rounded-lg text-sm transition-colors font-medium ${!activeMinPrice && !activeMaxPrice ? 'bg-orange-50 text-[#FF4500] font-semibold border border-orange-200' : 'text-gray-600 hover:bg-gray-50'}`}
-            >
-              Any Price
-            </button>
-          </li>
-          {PRICE_RANGES.map((range) => {
-            const isActive = activeMinPrice === String(range.min) && activeMaxPrice === String(range.max);
-            return (
-              <li key={range.label}>
-                <button
-                  onClick={() => updateParams({ min_price: isActive ? null : String(range.min), max_price: isActive ? null : String(range.max) })}
-                  className={`w-full text-left px-3 py-2 rounded-lg text-sm transition-colors font-medium ${isActive ? 'bg-orange-50 text-[#FF4500] font-semibold border border-orange-200' : 'text-gray-600 hover:bg-gray-50'}`}
-                >
-                  {range.label}
-                </button>
-              </li>
-            );
-          })}
-        </ul>
-      </FilterSection>
-
       {/* Availability */}
       <FilterSection title="Availability" expanded={expandedSections.availability} onToggle={() => toggleSection('availability')}>
         <label className={`flex items-center gap-2.5 cursor-pointer px-2 py-1.5 rounded-lg transition-colors ${inStockOnly ? 'bg-orange-50' : 'hover:bg-gray-50'}`}>
@@ -232,12 +192,6 @@ export default function ShopFilters({ categories, brands, totalCount, onApply }:
             {activeBrands.map((b) => (
               <FilterChip key={b} label={brands.find((br) => br.slug === b)?.name ?? b} onRemove={() => updateParams({ brand: activeBrands.filter((ab) => ab !== b) })} />
             ))}
-            {activeMinPrice && (
-              <FilterChip
-                label={`${formatPrice(Number(activeMinPrice))} – ${activeMaxPrice !== '0' && activeMaxPrice ? formatPrice(Number(activeMaxPrice)) : '+'}`}
-                onRemove={() => updateParams({ min_price: null, max_price: null })}
-              />
-            )}
             {inStockOnly && <FilterChip label="In Stock" onRemove={() => updateParams({ in_stock: null })} />}
           </div>
         </div>

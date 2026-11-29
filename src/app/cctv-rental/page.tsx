@@ -214,13 +214,6 @@ export default function CCTVRentalPage() {
             {/* 1. HERO */}
             <section className="relative min-h-[70vh] flex items-center bg-slate-900 overflow-hidden">
                 <div className="absolute inset-0 z-0">
-                    <Image
-                        src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=2670&auto=format&fit=crop"
-                        alt="Event CCTV Surveillance - Concert and Event Security Camera Rental"
-                        fill
-                        className="object-cover opacity-20"
-                        priority
-                    />
                     <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/90 to-slate-900/50" />
                 </div>
 

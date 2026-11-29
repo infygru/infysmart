@@ -21,11 +21,12 @@ export const metadata: Metadata = {
 };
 
 // Force refresh so you see new blogs immediately
-export const revalidate = 0;
+export const revalidate = 300;
 
 export default async function BlogIndexPage() {
   const blogs = await directus.request(readItems('blogs', {
     sort: ['-date_published'],
+    limit: 50,
   }));
 
   return (
@@ -60,13 +61,13 @@ export default async function BlogIndexPage() {
               <h2 className="text-3xl font-bold text-slate-900 mb-6">Our Commitment to Industry Knowledge</h2>
               <div className="space-y-4 text-sm text-slate-600 leading-relaxed">
                 <p>
-                  At InfySmart, we believe that an educated consumer makes the best technology decisions. The security and automation industry evolves at a breakneck pace. What was considered cutting-edge 5-Megapixel IP CCTV technology three years ago is now standard; today, the focus has shifted entirely towards Artificial Intelligence, deep learning algorithms, Facial Recognition access control, and edge-based video analytics.
+                  At Infysmart, we believe that an educated consumer makes the best technology decisions. The security and automation industry evolves at a breakneck pace. What was considered cutting-edge 5-Megapixel IP CCTV technology three years ago is now standard; today, the focus has shifted entirely towards Artificial Intelligence, deep learning algorithms, Facial Recognition access control, and edge-based video analytics.
                 </p>
                 <p>
                   Similarly, in the renewable energy sector, advancements in Monocrystalline PERC solar panels and hybrid inverter topologies are constantly changing the Return on Investment (ROI) calculations for commercial and residential installations. Navigating these technical shifts can be overwhelming for facility managers, HR departments, and homeowners alike.
                 </p>
                 <p>
-                  This official <strong>InfySmart Engineering Blog</strong> serves as a comprehensive resource to demystify these complex systems. Our in-house technical experts regularly publish deep dives, comparative analyses, and case studies detailing our real-world execution challenges. We aim to break down vendor jargon—explaining exactly what terms like WDR (Wide Dynamic Range), ONVIF compliance, Net-Metering, and Wiegand protocols actually mean in practical applications.
+                  This official <strong>Infysmart Engineering Blog</strong> serves as a comprehensive resource to demystify these complex systems. Our in-house technical experts regularly publish deep dives, comparative analyses, and case studies detailing our real-world execution challenges. We aim to break down vendor jargon—explaining exactly what terms like WDR (Wide Dynamic Range), ONVIF compliance, Net-Metering, and Wiegand protocols actually mean in practical applications.
                 </p>
               </div>
             </div>

@@ -23,11 +23,13 @@ export const metadata: Metadata = {
 };
 
 // Force dynamic rendering so new projects show up instantly
-export const dynamic = 'force-dynamic';
+export const revalidate = 300;
 
 export default async function ProjectsPage() {
-  // 1. Fetch ALL projects (Removed the 'Completed' filter for debugging)
-  const projects = await directus.request(readItems('projects'));
+  const projects = await directus.request(readItems('projects', {
+    filter: { status: { _eq: 'published' } },
+    sort: ['-date_created'],
+  }));
 
   return (
     <main className="min-h-screen bg-slate-50">

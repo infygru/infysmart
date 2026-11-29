@@ -19,17 +19,17 @@ import {
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Affordable Solar Panel Maintenance & Installation in Chennai, Coimbatore, Hosur | InfySmart",
+  title: "Affordable Solar Panel Maintenance & Installation in Chennai, Coimbatore, Hosur | Infysmart",
   description: "High-efficiency solar panel installation & maintenance for homes, factories, and industries across Tamil Nadu and Bangalore. On-grid, off-grid & solar 4G CCTV systems. Government-approved installer.",
   alternates: { canonical: 'https://infysmart.com/solar' },
   openGraph: {
-    title: "Solar Panel Installation & Maintenance in Chennai, Coimbatore, Hosur | InfySmart",
+    title: "Solar Panel Installation & Maintenance in Chennai, Coimbatore, Hosur | Infysmart",
     description: "On-grid, off-grid & solar 4G CCTV systems for homes and industries across Tamil Nadu & Bangalore.",
     url: 'https://infysmart.com/solar',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Solar Panel Installation by Infysmart' }],
   },
   twitter: {
-    title: "Solar Panel Installation in Tamil Nadu | InfySmart",
+    title: "Solar Panel Installation in Tamil Nadu | Infysmart",
     description: "On-grid, off-grid & Solar 4G CCTV systems across Tamil Nadu & Bangalore.",
     images: ['/og-image.png'],
   },
@@ -45,6 +45,45 @@ interface Service {
   slug: string;
 }
 
+const solarFaqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "How does a Net Metering system work?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "In an On-Grid system, the solar electricity you generate is consumed immediately by your house. If you generate more than you consume, the surplus is exported back to the TNEB grid. The new bi-directional Net Meter records this export. At the end of the billing cycle, TNEB subtracts your exported units from your imported units, and you only pay for the net difference. If you export more than you import, the surplus units are carried forward to the next billing cycle.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Will my solar system work during a power cut?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "A standard On-Grid solar system automatically shuts down during a grid power failure. This is a mandatory safety feature called anti-islanding to protect grid linemen who might be repairing the wires. If you want power during outages, you need a Hybrid System with a battery bank, which costs significantly more and does not qualify for net-metering subsidies in the same way.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "How to apply for the PM Surya Ghar Muft Bijli Yojana Subsidy?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "As a registered vendor, Infysmart assists you through the entire process. We register you on the National Portal, submit the technical feasibility reports, install DCR (Domestic Content Requirement) panels as mandated by the scheme, and facilitate the CEIG inspection and Net Meter installation. Once commissioned, the subsidy amount (up to ₹78,000 for 3kW) is credited directly to your bank account within 30 days.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Is a solar water pump a viable investment for agriculture?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Absolutely. Solar water pumps are off-grid systems meaning they don't require EB connections to operate. They are equipped with Variable Frequency Drives (VFDs) that power submersible or surface pumps directly from sunlight. Because they utilize direct DC power without necessitating expensive battery banks, they offer rapid payback periods for farmers facing unstable diesel prices or erratic farm electricity supply.",
+      },
+    },
+  ],
+};
+
 export default async function SolarPage() {
   const services = await directus.request(readItems('services', {
     filter: { slug: { _eq: 'solar' } },
@@ -59,17 +98,11 @@ export default async function SolarPage() {
 
   return (
     <main className="min-h-screen bg-slate-50 font-sans text-slate-900">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(solarFaqSchema) }} />
 
       {/* 1. HERO SECTION (SEO H1) */}
       <section className="relative h-[75vh] flex items-center bg-slate-900 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=2070&auto=format&fit=crop"
-            alt="Best Solar Panel Installation Company in Tamil Nadu Chennai Coimbatore"
-            fill
-            className="object-cover opacity-30"
-            priority
-          />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/80 to-transparent"></div>
         </div>
 
@@ -127,7 +160,7 @@ export default async function SolarPage() {
                 </li>
               </ul>
               <Link href="/get-quote/solar" className="inline-flex items-center text-green-700 font-bold hover:underline">
-                Apply for Subsidy via InfySmart &rarr;
+                Apply for Subsidy via Infysmart &rarr;
               </Link>
             </div>
             <div className="w-full md:w-1/3 bg-white p-6 rounded-xl shadow-lg border border-green-100 text-center">
@@ -279,7 +312,7 @@ export default async function SolarPage() {
                 <h2 className="text-2xl font-bold text-slate-900">We Serve All Districts</h2>
               </div>
               <p className="text-slate-600 mb-6 leading-relaxed">
-                InfySmart has a dedicated logistics and installation network covering every major district in Tamil Nadu. We execute projects for residential villas, farmhouses, and industrial estates.
+                Infysmart has a dedicated logistics and installation network covering every major district in Tamil Nadu. We execute projects for residential villas, farmhouses, and industrial estates.
               </p>
               <div className="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
                 <h4 className="font-bold text-slate-900 mb-4 border-b pb-2">Active Project Locations:</h4>
@@ -412,7 +445,7 @@ export default async function SolarPage() {
             <div className="bg-slate-50 p-6 rounded-xl shadow-sm border border-slate-200">
               <h4 className="text-lg font-bold text-slate-900 mb-2">How to apply for the PM Surya Ghar Muft Bijli Yojana Subsidy?</h4>
               <p className="text-slate-600 text-sm leading-relaxed">
-                As a registered vendor, InfySmart assists you through the entire process. We register you on the National Portal, submit the technical feasibility reports, install DCR (Domestic Content Requirement) panels as mandated by the scheme, and facilitate the CEIG inspection and Net Meter installation. Once commissioned, the subsidy amount (up to ₹78,000 for 3kW) is credited directly to your bank account within 30 days.
+                As a registered vendor, Infysmart assists you through the entire process. We register you on the National Portal, submit the technical feasibility reports, install DCR (Domestic Content Requirement) panels as mandated by the scheme, and facilitate the CEIG inspection and Net Meter installation. Once commissioned, the subsidy amount (up to ₹78,000 for 3kW) is credited directly to your bank account within 30 days.
               </p>
             </div>
 

@@ -13,7 +13,7 @@ import {
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: "Biometric Access Control Systems in Chennai, Coimbatore, Bangalore | InfySmart",
+    title: "Biometric Access Control Systems in Chennai, Coimbatore, Bangalore | Infysmart",
     description: "Advanced Biometric Attendance Machines & Door Access Control. Fingerprint, Face Recognition, and RFID systems for Offices & Factories across Tamil Nadu and Bangalore.",
     keywords: [
         "Biometric Access Control", "Time Attendance System", "Fingerprint Scanner",
@@ -23,13 +23,13 @@ export const metadata: Metadata = {
     ],
     alternates: { canonical: 'https://infysmart.com/services/biometric-systems' },
     openGraph: {
-        title: "Biometric Access Control Systems in Chennai, Coimbatore, Bangalore | InfySmart",
+        title: "Biometric Access Control Systems in Chennai, Coimbatore, Bangalore | Infysmart",
         description: "Fingerprint, face recognition & RFID access control for offices & factories across Tamil Nadu & Bangalore.",
         url: 'https://infysmart.com/services/biometric-systems',
         images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Biometric Access Control by Infysmart' }],
     },
     twitter: {
-        title: "Biometric Access Control Systems | InfySmart",
+        title: "Biometric Access Control Systems | Infysmart",
         description: "Fingerprint, face recognition & RFID systems for offices & factories in Tamil Nadu.",
         images: ['/og-image.png'],
     },
@@ -44,13 +44,6 @@ export default async function BiometricSystemsPage() {
             {/* 1. HERO SECTION */}
             <section className="relative h-[60vh] flex items-center bg-slate-900 overflow-hidden">
                 <div className="absolute inset-0 z-0">
-                    <Image
-                        src="https://images.unsplash.com/photo-1629235824987-94e43b677a83?q=80&w=2670&auto=format&fit=crop"
-                        alt="Biometric Access Control System Installation"
-                        fill
-                        className="object-cover opacity-20"
-                        priority
-                    />
                     <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/80 to-transparent"></div>
                 </div>
 

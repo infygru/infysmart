@@ -4,8 +4,8 @@ import { ShoppingCart, Phone } from 'lucide-react';
 import FadeIn from '@/components/animations/FadeIn';
 
 export const metadata: Metadata = {
-  title: 'CCTV Camera Price List 2025 — Hikvision, Dahua, CP Plus | Infysmart',
-  description: 'Complete CCTV camera price list 2025 in India. Hikvision 2MP from ₹1,200, Dahua 5MP from ₹3,500, PTZ cameras from ₹8,000. Installation packages from ₹12,000. Buy online or get installed.',
+  title: 'CCTV Camera Price List 2026 — Hikvision, Dahua, CP Plus | Infysmart',
+  description: 'Complete CCTV camera price list 2026 in India. Hikvision 2MP from ₹1,200, Dahua 5MP from ₹3,500, PTZ cameras from ₹8,000. Installation packages from ₹12,000. Buy online or get installed.',
   keywords: [
     'CCTV camera price',
     'CCTV camera price list 2025',
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: 'https://infysmart.com/cctv-camera-price' },
   openGraph: {
-    title: 'CCTV Camera Price List 2025 | Hikvision, Dahua, CP Plus | Infysmart',
-    description: 'Complete CCTV camera price guide 2025. Hikvision, Dahua, CP Plus prices with installation costs. Buy online or get installed across India.',
+    title: 'CCTV Camera Price List 2026 | Hikvision, Dahua, CP Plus | Infysmart',
+    description: 'Complete CCTV camera price guide 2026. Hikvision, Dahua, CP Plus prices with installation costs. Buy online or get installed across India.',
     url: 'https://infysmart.com/cctv-camera-price',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'CCTV Camera Price List India 2025' }],
   },

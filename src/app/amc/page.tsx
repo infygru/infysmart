@@ -12,7 +12,7 @@ import {
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: "CCTV & Solar AMC Services in Chennai, Coimbatore, Bangalore | InfySmart",
+    title: "CCTV & Solar AMC Services in Chennai, Coimbatore, Bangalore | Infysmart",
     description: "Comprehensive Annual Maintenance Contracts for CCTV, Solar, Fire Alarms & Biometric systems. On-site repair & preventive maintenance across Tamil Nadu and Bangalore. AMC starting ₹450/year.",
     keywords: [
         "CCTV AMC Service", "Annual Maintenance Contract CCTV", "Security System Repair",
@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     ],
     alternates: { canonical: 'https://infysmart.com/amc' },
     openGraph: {
-        title: "CCTV & Solar AMC Services in Chennai, Coimbatore, Bangalore | InfySmart",
+        title: "CCTV & Solar AMC Services in Chennai, Coimbatore, Bangalore | Infysmart",
         description: "Comprehensive AMC for CCTV, Solar, Fire Alarms & Biometric systems. Starting ₹450/year across Tamil Nadu & Bangalore.",
         url: 'https://infysmart.com/amc',
         images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'CCTV AMC Services by Infysmart' }],
     },
     twitter: {
-        title: "CCTV & Solar AMC Services | InfySmart",
+        title: "CCTV & Solar AMC Services | Infysmart",
         description: "Comprehensive AMC for CCTV, Solar & Biometric systems. Starting ₹450/year.",
         images: ['/og-image.png'],
     },
@@ -36,20 +36,53 @@ export const metadata: Metadata = {
 
 export const revalidate = 60;
 
+const amcFaqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+        {
+            "@type": "Question",
+            name: "What is the difference between Comprehensive and Non-Comprehensive AMCs?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "A Non-Comprehensive AMC covers only the service charges for repairs and the scheduled quarterly visits; if a camera or hard drive needs replacement, the cost of the spare part is billed separately. A Comprehensive AMC covers both the service labor AND the cost of replacing faulty hardware components during the contract period, offering total peace of mind and predictable budgeting.",
+            },
+        },
+        {
+            "@type": "Question",
+            name: "Will you take over the AMC if the system was installed by someone else?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "Yes. Before we sign the AMC, our engineers conduct a thorough initial site audit to evaluate the current health, cabling quality, and configuration of your existing setup. If critical flaws exist (like exposed wiring), we provide a one-time rectification quote to bring the system up to our maintainable standards, after which the AMC commences.",
+            },
+        },
+        {
+            "@type": "Question",
+            name: "Are standby cameras provided during repairs?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "Yes, under specific premium industrial contracts. If a critical component like a multi-channel NVR or a primary entrance camera needs to be taken to our service center for PCB repair, we temporarily install a standby unit to ensure your premises remain under surveillance until the original component is fixed.",
+            },
+        },
+        {
+            "@type": "Question",
+            name: "How do I track when my next service is due?",
+            acceptedAnswer: {
+                "@type": "Answer",
+                text: "We utilize a digital ticketing and CRM system. You will receive an automated email/SMS reminder 7 days before your scheduled quarterly preventive maintenance visit. Post-service, you receive a digital service report signed by our technician detailing the health parameters of your system.",
+            },
+        },
+    ],
+};
+
 export default async function AMCPage() {
     return (
         <main className="min-h-screen bg-slate-50 font-sans text-slate-900 overflow-x-hidden">
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(amcFaqSchema) }} />
 
             {/* 1. HERO SECTION */}
             <section className="relative h-[60vh] flex items-center bg-slate-900 overflow-hidden">
                 <div className="absolute inset-0 z-0">
-                    <Image
-                        src="https://images.unsplash.com/photo-1621905251189-08b95d620045?q=80&w=2669&auto=format&fit=crop"
-                        alt="CCTV Camera Repair and AMC Service"
-                        fill
-                        className="object-cover opacity-20"
-                        priority
-                    />
                     <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/80 to-transparent"></div>
                 </div>
 

@@ -64,24 +64,28 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 // Force refresh
-export const revalidate = 0;
+export const revalidate = 3600;
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
 
-  // 1. Fetch Current Blog & "Read Next" suggestions
-  const blogs = await directus.request(readItems('blogs', {
-    sort: ['-date_published'],
-    limit: 3
-  }));
+  // Fetch current blog by slug + recent blogs for "Read Next" in parallel
+  const [blogResult, nextBlogsResult] = await Promise.all([
+    directus.request(readItems('blogs', {
+      filter: { slug: { _eq: slug } } as Record<string, unknown>,
+      limit: 1,
+    })),
+    directus.request(readItems('blogs', {
+      sort: ['-date_published'],
+      filter: { slug: { _neq: slug } } as Record<string, unknown>,
+      limit: 2,
+    })),
+  ]);
 
-  // Find the current blog
-  const currentBlog = blogs.find(b => b.slug === slug);
-
+  const currentBlog = blogResult[0];
   if (!currentBlog) notFound();
 
-  // Get other blogs for "Read Next"
-  const nextBlogs = blogs.filter(b => b.slug !== slug).slice(0, 2);
+  const nextBlogs = nextBlogsResult;
 
   // 2. Define Breadcrumb Structure
   const breadcrumbItems = [
@@ -93,11 +97,13 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   const articleSchema = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "BlogPosting",
     headline: currentBlog.title,
     description: currentBlog.summary,
+    url: `https://infysmart.com/blog/${slug}`,
     image: currentBlog.image ? getAssetUrl(currentBlog.image) : 'https://infysmart.com/og-image.png',
     datePublished: currentBlog.date_published,
+    dateModified: currentBlog.date_updated || currentBlog.date_published,
     author: {
       "@type": "Person",
       name: currentBlog.author || "Infysmart Team",

@@ -275,13 +275,6 @@ export default async function CCTVPage() {
       {/* 1. HERO SECTION (SEO Optimized H1) */}
       <section className="relative h-[75vh] flex items-center bg-slate-900 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?q=80&w=2070&auto=format&fit=crop"
-            alt="Best CCTV Camera Installation Service in Chennai Tamil Nadu"
-            fill
-            className="object-cover opacity-20"
-            priority
-          />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/90 to-transparent"></div>
         </div>
 

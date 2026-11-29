@@ -19,17 +19,24 @@ import {
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Smart Automation & Security Systems in Chennai, Bangalore, Coimbatore | InfySmart",
+  title: "Smart Automation & Security Systems in Chennai, Bangalore, Coimbatore | Infysmart",
   description: "Secure building automation systems including gate motors, rolling shutters, boom barriers & office access control in Tamil Nadu and Bangalore. Expert installation & AMC support.",
+  keywords: [
+    "gate motor installation Chennai", "automatic gate motor Hosur", "rolling shutter motor installation",
+    "boom barrier installation Tamil Nadu", "building automation system", "access control system Chennai",
+    "sliding gate automation", "swing gate motor", "UHF boom barrier FASTag integration",
+    "gate automation Bangalore", "CAME gate motor", "NICE gate motor", "FAAC gate automation",
+    "building automation Coimbatore", "smart gate system",
+  ],
   alternates: { canonical: 'https://infysmart.com/automation' },
   openGraph: {
-    title: "Smart Automation & Security Systems in Chennai, Bangalore, Coimbatore | InfySmart",
+    title: "Smart Automation & Security Systems in Chennai, Bangalore, Coimbatore | Infysmart",
     description: "Gate motors, rolling shutters, boom barriers & access control across Tamil Nadu & Bangalore.",
     url: 'https://infysmart.com/automation',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Building Automation Systems by Infysmart' }],
   },
   twitter: {
-    title: "Smart Automation Systems in Tamil Nadu | InfySmart",
+    title: "Smart Automation Systems in Tamil Nadu | Infysmart",
     description: "Gate motors, rolling shutters & access control across Tamil Nadu & Bangalore.",
     images: ['/og-image.png'],
   },
@@ -45,6 +52,45 @@ interface Service {
   slug: string;
 }
 
+const automationFaqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "What happens to an automatic gate during a power cut?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "All professional gate motors are equipped with a mechanical release mechanism. You will be provided with a customized release key that decouples the motor from the gearing system, allowing you to slide or push the gate manually. Additionally, many 24V DC residential motors come with optional backup batteries that can operate the gate for 10-20 cycles without mains power.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Is it safe? Can children or pets get crushed by an automated gate?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Safety is our highest priority. Every gate motor installation includes infrared photocell sensors mounted across the driveway. If the invisible beam is broken by a car, child, or pet while the gate is closing, the motor instantaneously halts and reverses operation. Furthermore, modern control panels feature built-in obstacle detection torque-sensors that reverse upon hitting an unusually high resistance.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Can existing manual gates be automated, or do I need a new gate?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "In 95% of scenarios, your existing manual gates can be automated. We retrofit the hardware by welding a galvanized rack onto a sliding gate or attaching articulated arms onto swing gate pillars. We only require that the existing physical structure (hinges, tracks, and wheels) operates smoothly without excessive mechanical friction before we install the motor.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "How do boom barriers integrate with FASTag or UHF readers?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "For rapid access in IT parks or high-traffic apartments, we integrate Boom Barriers with UHF (Ultra High Frequency) RFID readers. These readers function similarly to highway FASTags, reading authorized vehicle tags attached to the windshield from 5-10 meters away. This triggers the boom barrier to open automatically without the driver needing to stop, dramatically reducing entry congestion.",
+      },
+    },
+  ],
+};
+
 export default async function AutomationPage() {
   const services = await directus.request(readItems('services', {
     filter: { slug: { _eq: 'automation' } },
@@ -59,17 +105,11 @@ export default async function AutomationPage() {
 
   return (
     <main className="min-h-screen bg-slate-50 font-sans text-slate-900">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(automationFaqSchema) }} />
 
       {/* 1. HERO SECTION */}
       <section className="relative h-[75vh] flex items-center bg-slate-950 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="https://images.unsplash.com/photo-1558002038-1091a560eaf3?q=80&w=2000&auto=format&fit=crop"
-            alt="Automatic Gate Motor Installation Chennai Tamil Nadu"
-            fill
-            className="object-cover opacity-30"
-            priority
-          />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/90 to-transparent"></div>
         </div>
 
@@ -267,7 +307,7 @@ export default async function AutomationPage() {
                 <h2 className="text-2xl font-bold text-slate-900">Industrial Projects TN</h2>
               </div>
               <p className="text-slate-600 mb-6 leading-relaxed">
-                InfySmart executes large-scale entrance automation for <strong>Special Economic Zones (SEZs)</strong>, Factories, and Logistics Parks across Tamil Nadu.
+                Infysmart executes large-scale entrance automation for <strong>Special Economic Zones (SEZs)</strong>, Factories, and Logistics Parks across Tamil Nadu.
               </p>
               <div className="space-y-4">
                 <div className="flex gap-4 items-start">

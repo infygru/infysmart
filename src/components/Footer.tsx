@@ -42,16 +42,16 @@ export default function Footer({ settings }: { settings?: GlobalSettings | null 
 
             {/* Social */}
             <div className="flex gap-3">
-              <a href="#" aria-label="Infysmart on Facebook" className="p-2 bg-slate-900 rounded-lg border border-slate-800 hover:border-brand-blue hover:text-white transition">
+              <a href="https://www.facebook.com/infysmart" target="_blank" rel="noopener noreferrer" aria-label="Infysmart on Facebook" className="p-2 bg-slate-900 rounded-lg border border-slate-800 hover:border-brand-blue hover:text-white transition">
                 <Facebook className="h-4 w-4" />
               </a>
-              <a href="#" aria-label="Infysmart on Instagram" className="p-2 bg-slate-900 rounded-lg border border-slate-800 hover:border-brand-blue hover:text-white transition">
+              <a href="https://www.instagram.com/infysmart" target="_blank" rel="noopener noreferrer" aria-label="Infysmart on Instagram" className="p-2 bg-slate-900 rounded-lg border border-slate-800 hover:border-brand-blue hover:text-white transition">
                 <Instagram className="h-4 w-4" />
               </a>
-              <a href="#" aria-label="Infysmart on LinkedIn" className="p-2 bg-slate-900 rounded-lg border border-slate-800 hover:border-brand-blue hover:text-white transition">
+              <a href="https://www.linkedin.com/company/infysmart" target="_blank" rel="noopener noreferrer" aria-label="Infysmart on LinkedIn" className="p-2 bg-slate-900 rounded-lg border border-slate-800 hover:border-brand-blue hover:text-white transition">
                 <Linkedin className="h-4 w-4" />
               </a>
-              <a href="#" aria-label="Infysmart on YouTube" className="p-2 bg-slate-900 rounded-lg border border-slate-800 hover:border-brand-blue hover:text-white transition">
+              <a href="https://www.youtube.com/@infysmart" target="_blank" rel="noopener noreferrer" aria-label="Infysmart on YouTube" className="p-2 bg-slate-900 rounded-lg border border-slate-800 hover:border-brand-blue hover:text-white transition">
                 <Youtube className="h-4 w-4" />
               </a>
             </div>

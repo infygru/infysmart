@@ -107,13 +107,6 @@ export default async function ChennaiAMCPage() {
             {/* 1. HERO SECTION */}
             <section className="relative h-[70vh] min-h-[600px] flex items-center bg-slate-900 overflow-hidden">
                 <div className="absolute inset-0 z-0">
-                    <Image
-                        src="https://images.unsplash.com/photo-1621905251189-08b95d620045?q=80&w=2669&auto=format&fit=crop"
-                        alt="CCTV AMC Service Chennai"
-                        fill
-                        className="object-cover opacity-20"
-                        priority
-                    />
                     <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/90 to-transparent"></div>
                 </div>
 

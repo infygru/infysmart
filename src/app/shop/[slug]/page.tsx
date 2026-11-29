@@ -1,14 +1,12 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { directus, getAssetUrl } from '@/lib/directus';
-import { readItems, readSingleton } from '@directus/sdk';
-import type { Product, ProductCategory, ProductBrand, ProductImage, GlobalSettings, ProductReview } from '@/lib/directus';
+import { readItems } from '@directus/sdk';
+import type { Product, ProductCategory, ProductBrand, ProductImage, ProductReview } from '@/lib/directus';
 import ProductGallery from '@/components/shop/ProductGallery';
-import AddToCartSection from '@/components/shop/AddToCartSection';
 import ProductCard from '@/components/shop/ProductCard';
 import ProductReviews from '@/components/shop/ProductReviews';
-import { formatPrice, getEffectivePrice, extractGST, extractBasePrice } from '@/lib/utils';
-import { CheckCircle2, Package, ShieldCheck, Truck, ChevronRight, Tag, AlertTriangle } from 'lucide-react';
+import { CheckCircle2, Package, ShieldCheck, Truck, ChevronRight, Tag, Phone } from 'lucide-react';
 import Link from 'next/link';
 
 export const revalidate = 60;
@@ -73,11 +71,6 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   const product = products[0];
   if (!product) notFound();
 
-  let gstRate = 18;
-  try {
-    const settings = await directus.request(readSingleton('global_settings', { fields: ['gst_rate'] } as never)) as GlobalSettings;
-    gstRate = Number(settings.gst_rate ?? 18);
-  } catch { /* use default */ }
 
   const category = product.category as ProductCategory | null;
   const brand = product.brand as ProductBrand | null;
@@ -88,15 +81,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     ...sortedImages.filter((img) => img.image !== product.thumbnail),
   ] as ProductImage[];
 
-  const priceNum = Number(product.price);
-  const salePriceNum = product.sale_price !== null ? Number(product.sale_price) : null;
-  const effectivePrice = getEffectivePrice(priceNum, salePriceNum);
-  const hasDiscount = salePriceNum !== null && salePriceNum < priceNum;
-  const discountPercent = hasDiscount ? Math.round(((priceNum - effectivePrice) / priceNum) * 100) : 0;
-  const gstAmount = extractGST(effectivePrice, gstRate);
-  const basePrice = extractBasePrice(effectivePrice, gstRate);
   const isOutOfStock = product.track_inventory && product.stock_quantity <= 0;
-  const isLowStock = product.track_inventory && product.stock_quantity > 0 && product.stock_quantity <= 5;
 
   const relatedProducts = category
     ? await directus.request(readItems('products', {
@@ -125,10 +110,6 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   
   const totalRating = reviews.reduce((sum, r) => sum + r.rating, 0);
   const avgRating = reviews.length > 0 ? (totalRating / reviews.length).toFixed(1) : undefined;
-
-  // priceValidUntil = 1 year from today (not from date_created)
-  // eslint-disable-next-line react-hooks/purity
-  const priceValidUntil = new Date(Date.now() + 365 * 24 * 60 * 60 * 1000).toISOString().split('T')[0];
 
   const productSchema = {
     '@context': 'https://schema.org',
@@ -159,30 +140,10 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     } : {}),
     offers: {
       '@type': 'Offer',
-      priceCurrency: 'INR',
-      price: effectivePrice,
-      priceValidUntil,
       itemCondition: 'https://schema.org/NewCondition',
       availability: isOutOfStock ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock',
       seller: { '@id': 'https://infysmart.com/#organization' },
       url: `https://infysmart.com/shop/${product.slug}`,
-      hasMerchantReturnPolicy: {
-        '@type': 'MerchantReturnPolicy',
-        applicableCountry: 'IN',
-        returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
-        merchantReturnDays: 7,
-        returnMethod: 'https://schema.org/ReturnByMail',
-      },
-      shippingDetails: {
-        '@type': 'OfferShippingDetails',
-        shippingRate: { '@type': 'MonetaryAmount', currency: 'INR', value: 0 },
-        shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'IN' },
-        deliveryTime: {
-          '@type': 'ShippingDeliveryTime',
-          handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 1, unitCode: 'DAY' },
-          transitTime: { '@type': 'QuantitativeValue', minValue: 2, maxValue: 5, unitCode: 'DAY' },
-        },
-      },
     },
   };
 
@@ -264,31 +225,27 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                 </p>
               )}
 
-              {/* Price block */}
+              {/* Price on request block */}
               <div className="bg-orange-50 rounded-2xl p-5 border border-orange-100">
-                <div className="flex items-baseline gap-3 flex-wrap">
-                  <span className="text-3xl font-extrabold text-gray-900">{formatPrice(effectivePrice)}</span>
-                  {hasDiscount && (
-                    <>
-                      <span className="text-lg text-gray-400 line-through">{formatPrice(priceNum)}</span>
-                      <span className="bg-gradient-to-r from-[#FF4500] to-orange-500 text-white text-sm font-bold px-2.5 py-0.5 rounded-lg">
-                        {discountPercent}% OFF
-                      </span>
-                    </>
-                  )}
-                </div>
-                <div className="mt-2 text-xs text-gray-500 space-y-0.5">
-                  <p>Incl. {gstRate}% GST — Base: {formatPrice(basePrice)} + Tax: {formatPrice(gstAmount)}</p>
-                  {isLowStock && !isOutOfStock && (
-                    <p className="flex items-center gap-1 text-amber-600 font-semibold">
-                      <AlertTriangle className="w-3 h-3" /> Only {product.stock_quantity} units remaining
-                    </p>
-                  )}
-                  {isOutOfStock && <p className="text-gray-400 font-semibold">Currently out of stock</p>}
-                </div>
+                <p className="text-sm font-semibold text-gray-700 mb-1">Price on Request</p>
+                <p className="text-xs text-gray-500">Contact us for the latest pricing and availability.</p>
+                {isOutOfStock && <p className="text-xs text-gray-400 font-semibold mt-2">Currently out of stock</p>}
               </div>
 
-              <AddToCartSection product={product} />
+              <div className="flex flex-col sm:flex-row gap-3">
+                <a
+                  href="tel:+919445675619"
+                  className="flex-1 flex items-center justify-center gap-2 bg-gradient-to-r from-[#FF4500] to-orange-500 hover:from-orange-600 hover:to-orange-400 text-white py-3 rounded-xl font-bold text-sm transition-all"
+                >
+                  <Phone className="w-4 h-4" /> Call for Price
+                </a>
+                <a
+                  href="/contact"
+                  className="flex-1 flex items-center justify-center gap-2 border border-gray-300 bg-white text-gray-700 hover:border-[#FF4500] hover:text-[#FF4500] py-3 rounded-xl font-bold text-sm transition-all"
+                >
+                  Get a Quote
+                </a>
+              </div>
 
               {/* Trust badges */}
               <div className="grid grid-cols-2 gap-3">

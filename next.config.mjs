@@ -4,6 +4,15 @@ const nextConfig = {
   poweredByHeader: false, // Remove X-Powered-By header
   compress: true,         // Gzip compression (enabled by default, explicit here)
 
+  async rewrites() {
+    return [
+      // Serve dynamic OG image for all missing static image references
+      { source: '/og-image.png',         destination: '/opengraph-image' },
+      { source: '/logo.png',             destination: '/infysmart.webp' },
+      { source: '/apple-touch-icon.png', destination: '/infysmart.webp' },
+    ];
+  },
+
   async redirects() {
     return [
       // Canonical: www → non-www (permanent)

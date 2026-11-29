@@ -13,7 +13,7 @@ import {
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: "Video Door Phone Installation in Chennai, Coimbatore, Bangalore | InfySmart",
+    title: "Video Door Phone Installation in Chennai, Coimbatore, Bangalore | Infysmart",
     description: "Secure your home with Video Door Phones (VDP) & IP Intercoms. Authorized dealers in Chennai, Hosur, Coimbatore, Dharmapuri, and Bengaluru.",
     keywords: [
         "Video Door Phone Installation", "wireless video door phone", "Hikvision Video Door Phone",
@@ -23,13 +23,13 @@ export const metadata: Metadata = {
     ],
     alternates: { canonical: 'https://infysmart.com/services/video-door-phones' },
     openGraph: {
-        title: "Video Door Phone Installation in Chennai, Coimbatore, Bangalore | InfySmart",
+        title: "Video Door Phone Installation in Chennai, Coimbatore, Bangalore | Infysmart",
         description: "Video Door Phones & IP Intercoms for homes & apartments. Authorized dealers in Tamil Nadu & Bangalore.",
         url: 'https://infysmart.com/services/video-door-phones',
         images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Video Door Phone Installation by Infysmart' }],
     },
     twitter: {
-        title: "Video Door Phone Installation | InfySmart",
+        title: "Video Door Phone Installation | Infysmart",
         description: "Video Door Phones & IP Intercoms in Tamil Nadu & Bangalore.",
         images: ['/og-image.png'],
     },
@@ -44,13 +44,6 @@ export default async function VideoDoorPhonePage() {
             {/* 1. HERO SECTION */}
             <section className="relative h-[60vh] flex items-center bg-slate-900 overflow-hidden">
                 <div className="absolute inset-0 z-0">
-                    <Image
-                        src="https://images.unsplash.com/photo-1558002038-1091a0a5e727?q=80&w=2696&auto=format&fit=crop"
-                        alt="Video Door Phone Installation Service Chennai"
-                        fill
-                        className="object-cover opacity-30"
-                        priority
-                    />
                     <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/80 to-transparent"></div>
                 </div>
 
