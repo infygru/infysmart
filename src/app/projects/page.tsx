@@ -28,7 +28,7 @@ export const revalidate = 300;
 export default async function ProjectsPage() {
   const projects = await directus.request(readItems('projects', {
     filter: { status: { _eq: 'published' } } as Record<string, unknown>,
-    sort: ['-date_created'],
+    sort: ['-id'] as never,
   }));
 
   return (
