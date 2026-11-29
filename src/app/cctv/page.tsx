@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic';
 import { directus } from '@/lib/directus';
 import { readItems } from '@directus/sdk';
 import Image from 'next/image';
@@ -18,7 +19,6 @@ import {
 
 import { Metadata } from 'next';
 
-export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: 'CCTV Camera Installation & Price in Chennai, Hosur, Coimbatore, Bangalore | Infysmart',

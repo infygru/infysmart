@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic';
 import { directus, getAssetUrl, Service, ProductBrand } from '@/lib/directus';
 import { readItems, readSingleton } from '@directus/sdk';
 import Hero from '@/components/Hero';
@@ -52,7 +53,6 @@ export const metadata: Metadata = {
   },
 };
 
-export const revalidate = 60;
 
 export default async function HomePage() {
   const [settings, services, clients, projects, featuredProducts, brands] = await Promise.all([

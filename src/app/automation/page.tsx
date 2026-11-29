@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic';
 import { directus } from '@/lib/directus';
 import { readItems } from '@directus/sdk';
 import Image from 'next/image';

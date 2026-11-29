@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic';
 import { directus } from '@/lib/directus';
 import { readItems } from '@directus/sdk';
 import BlogListClient from './BlogListClient';
@@ -21,7 +22,6 @@ export const metadata: Metadata = {
 };
 
 // Force refresh so you see new blogs immediately
-export const revalidate = 300;
 
 export default async function BlogIndexPage() {
   const blogs = await directus.request(readItems('blogs', {

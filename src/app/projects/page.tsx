@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic';
 import { directus, getAssetUrl } from '@/lib/directus';
 import { readItems } from '@directus/sdk';
 import Image from 'next/image';
@@ -23,7 +24,6 @@ export const metadata: Metadata = {
 };
 
 // Force dynamic rendering so new projects show up instantly
-export const revalidate = 300;
 
 export default async function ProjectsPage() {
   const projects = await directus.request(readItems('projects', {

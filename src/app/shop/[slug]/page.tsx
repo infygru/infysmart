@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { directus, getAssetUrl } from '@/lib/directus';
@@ -9,7 +10,6 @@ import ProductReviews from '@/components/shop/ProductReviews';
 import { CheckCircle2, Package, ShieldCheck, Truck, ChevronRight, Tag, Phone } from 'lucide-react';
 import Link from 'next/link';
 
-export const revalidate = 60;
 
 export async function generateStaticParams() {
   try {

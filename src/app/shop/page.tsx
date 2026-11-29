@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic';
 import { Suspense } from 'react';
 import Link from 'next/link';
 import { Metadata } from 'next';
@@ -10,7 +11,6 @@ import { Search, SlidersHorizontal } from 'lucide-react';
 import ShopSearchBar from '@/components/shop/ShopSearchBar';
 import MobileFilterDrawer from '@/components/shop/MobileFilterDrawer';
 
-export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: 'Buy CCTV Cameras Online | Hikvision, Dahua, CP Plus — Best Price | Infysmart',

@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic';
 import { directus, getAssetUrl } from '@/lib/directus';
 import { readItems } from '@directus/sdk';
 import Image from 'next/image';
@@ -64,7 +65,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 // Force refresh
-export const revalidate = 3600;
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
