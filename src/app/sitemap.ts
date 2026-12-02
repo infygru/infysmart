@@ -5,7 +5,7 @@ import { readItems } from '@directus/sdk';
 const BASE_URL = 'https://infysmart.com';
 
 // Use today's date for all static pages so Google sees them as freshly validated
-const SITE_UPDATED = new Date('2026-12-01');
+const SITE_UPDATED = new Date('2026-12-02');
 
 const staticPages: MetadataRoute.Sitemap = [
   {
@@ -118,7 +118,8 @@ const staticPages: MetadataRoute.Sitemap = [
     'puducherry', 'cuddalore', 'madurai', 'salem', 'trichy', 'vellore',
     'ambattur-industrial-estate', 'guindy-industrial-estate', 'sriperumbudur-oragadam',
     'sipcot-irungattukottai', 'sipcot-siruseri', 'kanchipuram-vallam',
-    'karnataka', 'bangalore', 'hosapete-tumkur',
+    'karnataka', 'bangalore', 'koramangala', 'sarjapur-road',
+    'hosa-road-bangalore', 'south-bangalore', 'hosapete-tumkur',
   ].map((slug) => ({
     url: `${BASE_URL}/cctv-installation/${slug}`,
     lastModified: SITE_UPDATED,

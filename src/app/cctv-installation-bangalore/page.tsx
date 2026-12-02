@@ -4,13 +4,23 @@ import { MapPin, CheckCircle2, Phone, Star } from 'lucide-react';
 import FadeIn from '@/components/animations/FadeIn';
 
 export const metadata: Metadata = {
-  title: 'CCTV Installation Service in Bangalore | Best CCTV Camera Price | Infysmart',
-  description: 'Professional CCTV camera installation in Bangalore starting ₹12,000. Authorized Hikvision & Dahua dealer. Serving offices, IT parks, factories in Electronic City, Whitefield, Hosur Road. Free site survey.',
+  title: 'CCTV Installation in Bangalore | Koramangala, Sarjapur Road, Hosa Road, Carmelaram | Infysmart',
+  description: 'Professional CCTV camera installation in Bangalore starting ₹12,000. Serving Koramangala, Sarjapur Road, Hosa Road, Carmelaram, Dodakkanalli, HSR Layout, Electronic City & all South Bengaluru areas. Authorized Hikvision & Dahua dealer. Free site survey.',
   keywords: [
     'CCTV installation Bangalore',
     'CCTV camera installation service Bangalore',
     'CCTV camera price Bangalore',
     'CCTV installer Bangalore',
+    'CCTV Koramangala',
+    'CCTV Sarjapur Road Bangalore',
+    'CCTV Hosa Road Bangalore',
+    'CCTV Carmelaram Bangalore',
+    'CCTV Dodakkanalli Bangalore',
+    'CCTV Kasavanahalli Bangalore',
+    'CCTV HSR Layout Bangalore',
+    'CCTV Bellandur Bangalore',
+    'CCTV South Bangalore',
+    'CCTV South Bengaluru',
     'CCTV for IT park Bangalore',
     'CCTV Electronic City',
     'CCTV Whitefield',
@@ -20,6 +30,8 @@ export const metadata: Metadata = {
     'CCTV AMC service Bangalore',
     'security camera Bangalore',
     'industrial CCTV Bangalore',
+    'CCTV apartment Sarjapur Road',
+    'CCTV startup office Koramangala',
   ],
   alternates: { canonical: 'https://infysmart.com/cctv-installation-bangalore' },
   openGraph: {
@@ -52,6 +64,14 @@ const localServiceSchema = {
     { '@type': 'AdministrativeArea', name: 'Electronic City' },
     { '@type': 'AdministrativeArea', name: 'Whitefield' },
     { '@type': 'AdministrativeArea', name: 'Hosur Road' },
+    { '@type': 'AdministrativeArea', name: 'Koramangala' },
+    { '@type': 'AdministrativeArea', name: 'Sarjapur Road' },
+    { '@type': 'AdministrativeArea', name: 'Hosa Road' },
+    { '@type': 'AdministrativeArea', name: 'Carmelaram' },
+    { '@type': 'AdministrativeArea', name: 'Dodakkanalli' },
+    { '@type': 'AdministrativeArea', name: 'Kasavanahalli' },
+    { '@type': 'AdministrativeArea', name: 'HSR Layout' },
+    { '@type': 'AdministrativeArea', name: 'Bellandur' },
     { '@type': 'AdministrativeArea', name: 'Attibele' },
     { '@type': 'AdministrativeArea', name: 'Anekal' },
   ],
@@ -77,19 +97,30 @@ const faqSchema = {
     },
     {
       '@type': 'Question',
-      name: 'Do you provide CCTV installation in Electronic City and Whitefield, Bangalore?',
+      name: 'Do you provide CCTV installation in Koramangala, Sarjapur Road, Hosa Road and Carmelaram?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. We serve Electronic City, Whitefield, Sarjapur Road, Hosur Road, Anekal, Attibele, and other South Bangalore areas with rapid deployment teams.',
+        text: 'Yes. We specifically serve South Bengaluru micro-areas including Koramangala (all blocks), Sarjapur Road, Hosa Road, Carmelaram, Dodakkanalli, Kasavanahalli, HSR Layout, Bellandur, Iblur Junction, Harlur Road, Ambalipura, Electronic City, and Whitefield. Free site survey with next-day scheduling.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How quickly can you install CCTV in South Bangalore areas like Carmelaram and Dodakkanalli?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Our Hosur headquarters is just ~75 km from Hosa Road and Carmelaram via Hosur Road, making us one of the fastest-responding CCTV service providers in this belt. We typically schedule a free site visit within 24 hours and complete installation within 48 hours for standard 4–8 camera systems.',
       },
     },
   ],
 };
 
 const bangaloreAreas = [
-  'Electronic City Phase I & II', 'Whitefield', 'Hosur Road', 'Sarjapur Road',
-  'Bannerghatta Road', 'Anekal', 'Attibele', 'HSR Layout', 'Koramangala',
-  'BTM Layout', 'Jayanagar', 'JP Nagar', 'Banashankari', 'Kengeri',
+  'Koramangala (All Blocks)', 'HSR Layout', 'Sarjapur Road', 'Hosa Road',
+  'Carmelaram', 'Dodakkanalli (Doddakannelli)', 'Kasavanahalli', 'Bellandur',
+  'Iblur Junction', 'Harlur Road', 'Ambalipura', 'Wipro Junction',
+  'Electronic City Phase I & II', 'Whitefield', 'Hosur Road', 'Singasandra',
+  'Kudlu Gate', 'Bannerghatta Road', 'BTM Layout', 'JP Nagar',
+  'Jayanagar', 'Banashankari', 'Anekal', 'Attibele', 'Kengeri',
 ];
 
 export default function BangaloreCCTVPage() {
@@ -121,7 +152,7 @@ export default function BangaloreCCTVPage() {
               </span>
             </h1>
             <p className="text-lg text-slate-300 mb-4 max-w-2xl leading-relaxed">
-              Professional CCTV installation for IT offices, apartments, factories, and retail establishments in Bangalore. Authorized Hikvision dealer serving Electronic City, Whitefield, Hosur Road and South Bangalore.
+              Professional CCTV installation for IT offices, apartments, startups, factories, and retail establishments across Bangalore. Authorized Hikvision &amp; Dahua dealer serving Koramangala, Sarjapur Road, Hosa Road, Carmelaram, Dodakkanalli, HSR Layout, Electronic City, Whitefield and all South Bengaluru areas.
             </p>
             <div className="flex items-center gap-2 mb-8">
               {[1,2,3,4,5].map(i => <Star key={i} className="w-5 h-5 text-yellow-400 fill-yellow-400" />)}
@@ -144,17 +175,19 @@ export default function BangaloreCCTVPage() {
         <div className="container mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
             <FadeIn direction="right">
-              <h2 className="text-3xl font-bold text-slate-900 mb-6">CCTV Solutions for Bangalore&apos;s IT &amp; Industrial Zones</h2>
+              <h2 className="text-3xl font-bold text-slate-900 mb-6">CCTV Solutions for South Bengaluru — Koramangala, Sarjapur Road, Hosa Road &amp; More</h2>
               <p className="text-slate-600 mb-6 leading-relaxed">
-                Bangalore&apos;s rapidly growing industrial corridor along Hosur Road — from Electronic City to Attibele — is a natural extension of our Hosur-based operations. We bring the same engineering standards that we apply to Tamil Nadu&apos;s SIPCOT industries to Bangalore&apos;s tech parks and manufacturing units.
+                South Bengaluru is Infysmart&apos;s primary Bangalore service zone. From startup offices in Koramangala and gated apartment communities along Sarjapur Road, to new residential projects on Hosa Road, Carmelaram, and Dodakkanalli — our technicians reach all these areas in under 24 hours from our Hosur base via Hosur Road.
               </p>
               <p className="text-slate-600 mb-8 leading-relaxed">
-                Whether it&apos;s a startup office needing a basic 4-camera system in Koramangala, or a 200-employee manufacturing unit in Electronic City requiring a 32-camera IP network with cloud backup, our teams deliver.
+                Whether it&apos;s a 4-camera setup for a startup in Koramangala, a 16-camera gated community system in Sarjapur Road, or a villa in Carmelaram or Dodakkanalli needing perimeter cameras — we deliver the same quality CCTV systems with free site survey and 1-year warranty.
               </p>
               <div className="space-y-3">
                 {[
+                  'Serving Koramangala, Sarjapur Road, Hosa Road & Carmelaram',
                   'Rapid deployment in Electronic City and Whitefield corridors',
-                  'IT-grade IP camera networks with VLAN isolation',
+                  'IT-grade IP camera networks with VLAN isolation for tech offices',
+                  'Free site survey — written quote within 24 hours',
                   'Same engineering standards as our SIPCOT deployments',
                   'Cross-border GST invoices for Karnataka clients',
                 ].map((point) => (
@@ -218,8 +251,16 @@ export default function BangaloreCCTVPage() {
                 a: 'CCTV installation in Bangalore starts from ₹12,000 for a 4-camera home setup. Office and IT park setups (8 cameras) start from ₹25,000. Industrial CCTV with 16+ IP cameras starts from ₹45,000. All prices include cameras, NVR/DVR, cabling and 1-year warranty.',
               },
               {
+                q: 'Do you serve Koramangala, Sarjapur Road, Hosa Road and Carmelaram?',
+                a: 'Yes. We specifically cover South Bengaluru micro-areas including Koramangala (all 8 blocks), Sarjapur Road, Hosa Road, Carmelaram, Dodakkanalli, Kasavanahalli, Bellandur, HSR Layout, Iblur Junction, Harlur Road, Ambalipura, and Wipro Junction. Free site visit within 24 hours.',
+              },
+              {
+                q: 'How fast can you install CCTV in Hosa Road or Carmelaram?',
+                a: 'Our Hosur headquarters is ~75 km from Hosa Road and Carmelaram via Hosur Road. We schedule free site surveys within 24 hours and complete standard 4–8 camera installations within 48 hours of the survey.',
+              },
+              {
                 q: 'Do you serve Electronic City and Whitefield in Bangalore?',
-                a: 'Yes. We have dedicated service teams for South Bangalore including Electronic City, Hosur Road, Attibele, Anekal, Whitefield, Sarjapur Road, and Bannerghatta Road areas.',
+                a: 'Yes. We have dedicated service teams for South Bangalore including Electronic City Phase I & II, Hosur Road, Attibele, Anekal, Whitefield, Sarjapur Road, and Bannerghatta Road areas.',
               },
             ].map((item) => (
               <div key={item.q} className="bg-slate-50 p-6 rounded-xl border border-slate-200">

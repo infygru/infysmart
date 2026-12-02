@@ -17,7 +17,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'CCTV Installation Service & Buy CCTV Cameras Online | Chennai, Hosur, Coimbatore, Bangalore | Infysmart',
-  description: 'Govt-approved CCTV installation starting ₹12,000. Buy Hikvision, Dahua & CP Plus cameras online with pan-India delivery. Expert installation for homes, offices & factories across Tamil Nadu & Karnataka.',
+  description: 'Govt-approved CCTV installation starting ₹12,000. Buy Hikvision, Dahua & CP Plus cameras online with pan-India delivery. Expert installation for homes, offices & factories across Tamil Nadu & Karnataka. Serving Koramangala, Sarjapur Road, Hosa Road, Carmelaram & all South Bengaluru areas.',
   keywords: [
     'CCTV installation service',
     'buy CCTV camera online',
@@ -26,6 +26,14 @@ export const metadata: Metadata = {
     'CCTV installation Hosur',
     'CCTV installation Coimbatore',
     'CCTV installation Bangalore',
+    'CCTV installation Koramangala',
+    'CCTV installation Sarjapur Road',
+    'CCTV installation Hosa Road',
+    'CCTV installation Carmelaram',
+    'CCTV Dodakkanalli',
+    'CCTV Kasavanahalli',
+    'CCTV South Bangalore',
+    'CCTV HSR Layout',
     'Hikvision camera price',
     'Dahua camera dealer',
     'CP Plus camera online',
